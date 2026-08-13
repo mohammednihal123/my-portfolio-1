@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Muhammad Nihal - Junior Penetration Tester & VAPT Analyst Portfolio. Specializing in Web Application Security, Network Security, and Vulnerability Assessment.">
+    <meta name="keywords" content="Cybersecurity, Penetration Testing, VAPT Analyst, Web Security, API Security, Muhammad Nihal, Portfolio">
+    <meta name="author" content="Muhammad Nihal">
+    <title>Muhammad Nihal | Jr. Penetration Tester & VAPT Analyst</title>
+    
+    <!-- Google Fonts: Inter for clean UI, IBM Plex Mono for technical/mono accents -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Lucide Icons via CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="header-container">
+            <a href="#home" class="logo">
+                MUHAMMAD NIHAL
+                <span class="logo-accent">
+                    <span class="pulse-dot"></span>
+                    <span class="mono-tag">SEC</span>
+                </span>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#labs" class="nav-link">Labs</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            
+            <div class="header-actions">
+                <a href="#" class="btn btn-outline cv-btn" download="Muhammad_Nihal_CV.pdf">
+                    <i data-lucide="download" class="btn-icon-left"></i>Download CV
+                </a>
+                <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-label">
+                        <i data-lucide="shield-check" class="label-icon"></i>
+                        <span>CYBERSECURITY | VAPT | PENETRATION TESTING</span>
+                    </div>
+                    <h1 class="hero-title">MUHAMMAD NIHAL</h1>
+                    <h2 class="hero-subtitle">Jr. Penetration Tester | VAPT Analyst | Cybersecurity Analyst</h2>
+                    <p class="hero-description">
+                        Cybersecurity-focused BCA graduate with hands-on training in penetration testing, VAPT, web application security, API security, reconnaissance, and vulnerability assessment.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="canvas-wrapper">
+                        <!-- Custom Canvas for Node and Scan Visualization -->
+                        <canvas id="heroCanvas"></canvas>
+                        <!-- Overlay elements to show mock radar/grid info -->
+                        <div class="scan-overlay">
+                            <div class="overlay-row"><span class="label">STATUS:</span> <span class="val green">ACTIVE</span></div>
+                            <div class="overlay-row"><span class="label">PORTS:</span> <span class="val">80, 443, 8080 SCANNING</span></div>
+                            <div class="overlay-row"><span class="label">SYSTEM:</span> <span class="val">SECURE</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <a href="#about" aria-label="Scroll Down">
+                    <i data-lucide="chevron-down"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <div class="section-tag">01 // ABOUT ME</div>
+                    <h2 class="section-title">Professional Summary</h2>
+                    <div class="accent-line"></div>
+                </div>
+                <div class="about-grid">
+                    <div class="about-card">
+                        <div class="about-card-icon">
+                            <i data-lucide="terminal"></i>
+                        </div>
+                        <h3>Technical Core</h3>
+                        <p>
+                            Detail-oriented BCA graduate driven to secure corporate assets and digital interfaces. Equipped with solid foundations in computer networks, operating systems, and application security guidelines.
+                        </p>
+                    </div>
+                    <div class="about-card">
+                        <div class="about-card-icon">
+                            <i data-lucide="shield"></i>
+                        </div>
+                        <h3>Methodology-Driven</h3>
+                        <p>
+                            Approaches vulnerability assessment with a structured methodology, applying OWASP Top 10 web vulnerabilities identification, port scanning, and recon techniques to minimize attack surfaces.
+                        </p>
+                    </div>
+                    <div class="about-card">
+                        <div class="about-card-icon">
+                            <i data-lucide="user-check"></i>
+                        </div>
+                        <h3>Recruiter Ready</h3>
+                        <p>
+                            Possesses strong reporting skills with the ability to clearly translate complex technical security findings into actionable mitigation instructions suitable for developers and stakeholders.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <div class="section-tag">02 // KNOWLEDGE BASE</div>
+                    <h2 class="section-title">Core Skills</h2>
+                    <div class="accent-line"></div>
+                </div>
+                
+                <div class="skills-grid">
+                    <!-- Category 1 -->
+                    <div class="skill-category-card">
+                        <div class="card-header">
+                            <i data-lucide="target" class="card-icon"></i>
+                            <h3>PENETRATION TESTING</h3>
+                        </div>
+                        <div class="card-body">
+                            <ul class="skill-list">
+                                <li><span class="skill-dot"></span>Web Security</li>
+                                <li><span class="skill-dot"></span>API Security</li>
+                                <li><span class="skill-dot"></span>VAPT</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Category 2 -->
+                    <div class="skill-category-card">
+                        <div class="card-header">
+                            <i data-lucide="globe" class="card-icon"></i>
+                            <h3>WEB SECURITY</h3>
+                        </div>
+                        <div class="card-body">
+                            <ul class="skill-list">
+                                <li><span class="skill-dot"></span>OWASP Top 10</li>
+                                <li><span class="skill-dot"></span>SQL Injection</li>
+                                <li><span class="skill-dot"></span>Cross-Site Scripting (XSS)</li>
+                                <li><span class="skill-dot"></span>CSRF / IDOR</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Category 3 -->
+                    <div class="skill-category-card">
+                        <div class="card-header">
+                            <i data-lucide="cpu" class="card-icon"></i>
+                            <h3>NETWORK SECURITY</h3>
+                        </div>
+                        <div class="card-body">
+                            <ul class="skill-list">
+                                <li><span class="skill-dot"></span>TCP/IP Protocols</li>
+                                <li><span class="skill-dot"></span>HTTP / HTTPS / DNS</li>
+                                <li><span class="skill-dot"></span>Port Enumeration</li>
+                                <li><span class="skill-dot"></span>Service Enumeration</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Category 4 -->
+                    <div class="skill-category-card">
+                        <div class="card-header">
+                            <i data-lucide="terminal" class="card-icon"></i>
+                            <h3>LINUX & SECURITY</h3>
+                        </div>
+                        <div class="card-body">
+                            <ul class="skill-list">
+                                <li><span class="skill-dot"></span>Kali Linux</li>
+                                <li><span class="skill-dot"></span>Linux CLI Navigation</li>
+                                <li><span class="skill-dot"></span>SSH Protocol</li>
+                                <li><span class="skill-dot"></span>Shell Scripting</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Category 5 -->
+                    <div class="skill-category-card">
+                        <div class="card-header">
+                            <i data-lucide="search" class="card-icon"></i>
+                            <h3>RECONNAISSANCE</h3>
+                        </div>
+                        <div class="card-body">
+                            <ul class="skill-list">
+                                <li><span class="skill-dot"></span>Information Gathering</li>
+                                <li><span class="skill-dot"></span>Directory Enumeration</li>
+                                <li><span class="skill-dot"></span>Service & OS Fingerprinting</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools Sub-section -->
+                <div class="tools-subsection">
+                    <h3 class="tools-title text-center">Security Toolset & Technologies</h3>
+                    <div class="tools-grid">
+                        
+                        <div class="tool-card">
+                            <div class="tool-head">
+                                <i data-lucide="eye" class="tool-icon"></i>
+                                <h4>Burp Suite</h4>
+                            </div>
+                            <p>Web application security testing, proxying, and vulnerability scanning.</p>
+                        </div>
+
+                        <div class="tool-card">
+                            <div class="tool-head">
+                                <i data-lucide="network" class="tool-icon"></i>
+                                <h4>Nmap</h4>
+                            </div>
+                            <p>Network discovery, host detection, and active port scanning.</p>
+                        </div>
+
+                        <div class="tool-card">
+                            <div class="tool-head">
+                                <i data-lucide="activity" class="tool-icon"></i>
+                                <h4>Wireshark</h4>
+                            </div>
+                            <p>Deep network packet capture, protocol analysis, and traffic inspection.</p>
+                        </div>
+
+                        <div class="tool-card">
+                            <div class="tool-head">
+                                <i data-lucide="folder-search" class="tool-icon"></i>
+                                <h4>Gobuster</h4>
+                            </div>
+                            <p>URI directory fuzzing, DNS sub-domain enumeration, and vhost discovery.</p>
+                        </div>
+
+                        <div class="tool-card">
+                            <div class="tool-head">
+                                <i data-lucide="code" class="tool-icon"></i>
+                                <h4>FFUF</h4>
+                            </div>
+                            <p>Fast web fuzzing tool for directory discovery and API endpoint mapping.</p>
+                        </div>
+
+                        <div class="tool-card">
+                            <div class="tool-head">
+                                <i data-lucide="scan" class="tool-icon"></i>
+                                <h4>Nessus</h4>
+                            </div>
+                            <p>Enterprise vulnerability scanner for vulnerability assessment and configuration checks.</p>
+                        </div>
+
+                        <div class="tool-card">
+                            <div class="tool-head">
+                                <i data-lucide="arrow-right-left" class="tool-icon"></i>
+                                <h4>Postman</h4>
+                            </div>
+                            <p>API endpoint testing, routing checks, and API security assessment.</p>
+                        </div>
+
+                        <div class="tool-card">
+                            <div class="tool-head">
+                                <i data-lucide="box" class="tool-icon"></i>
+                                <h4>Kali Linux</h4>
+                            </div>
+                            <p>Debian-derived penetration testing suite with thousands of specialized tools.</p>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <div class="section-tag">03 // TIMELINE</div>
+                    <h2 class="section-title">Professional Experience</h2>
+                    <div class="accent-line"></div>
+                </div>
+
+                <div class="timeline-container">
+                    <div class="timeline-line"></div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-marker">
+                            <div class="marker-dot"></div>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <span class="timeline-date"><i data-lucide="calendar" class="meta-icon"></i>2025 – Present</span>
+                                <h3 class="timeline-role">Cybersecurity Trainee</h3>
+                                <h4 class="timeline-company"><i data-lucide="building" class="meta-icon"></i>Offenso Hackers Academy</h4>
+                            </div>
+                            <div class="timeline-body">
+                                <p>
+                                    Engaging in intensive, practical training in penetration testing, vulnerability assessment, and application security.
+                                </p>
+                                <ul class="timeline-achievements">
+                                    <li>Conducted simulated penetration tests on target networks, APIs, and web services.</li>
+                                    <li>Learned structured reconnaissance, credential brute-forcing, and vertical/lateral privilege escalation.</li>
+                                    <li>Drafted structured vulnerability assessment reports summarizing severity levels, CVSS scores, and mitigation advice.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <div class="section-tag">04 // CASE STUDIES</div>
+                    <h2 class="section-title">Security Projects</h2>
+                    <div class="accent-line"></div>
+                </div>
+
+                <div class="projects-grid">
+                    
+                    <!-- Project 1 -->
+                    <article class="project-card">
+                        <div class="project-header">
+                            <span class="project-status completed"><span class="status-dot"></span>COMPLETED</span>
+                            <h3 class="project-name">External Network Vulnerability Assessment</h3>
+                        </div>
+                        <div class="project-body">
+                            <p class="project-desc">
+                                Executed a full-scope vulnerability scan and target analysis of a simulated enterprise external network. Pinpointed exposed legacy ports and unpatched service vulnerabilities.
+                            </p>
+                            <div class="project-meta">
+                                <div class="meta-label">Security Focus:</div>
+                                <div class="meta-val">Threat Modeling, Active Recon, Network Enumeration</div>
+                            </div>
+                            <div class="project-meta">
+                                <div class="meta-label">Tools Used:</div>
+                                <div class="project-tags">
+                                    <span>Nmap</span>
+                                    <span>Nessus</span>
+                                    <span>Metasploit</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card">
+                        <div class="project-header">
+                            <span class="project-status completed"><span class="status-dot"></span>COMPLETED</span>
+                            <h3 class="project-name">Web Application & API Penetration Test</h3>
+                        </div>
+                        <div class="project-body">
+                            <p class="project-desc">
+                                Performed penetration testing on a custom e-commerce system and its underlying REST endpoints. Documented critical vulnerabilities mapping to OWASP Top 10 API items.
+                            </p>
+                            <div class="project-meta">
+                                <div class="meta-label">Security Focus:</div>
+                                <div class="meta-val">API Security, SQLi, Broken Auth, Broken Object Level Auth (BOLA)</div>
+                            </div>
+                            <div class="project-meta">
+                                <div class="meta-label">Tools Used:</div>
+                                <div class="project-tags">
+                                    <span>Burp Suite</span>
+                                    <span>Postman</span>
+                                    <span>FFUF</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card">
+                        <div class="project-header">
+                            <span class="project-status progress"><span class="status-dot"></span>IN PROGRESS</span>
+                            <h3 class="project-name">Automated Directory & Endpoint Fuzzer</h3>
+                        </div>
+                        <div class="project-body">
+                            <p class="project-desc">
+                                Developing an open-source, concurrent web enumeration utility to sweep targets for open files, hidden paths, and exposed API endpoints. Designed for lightweight, fast recon workflows.
+                            </p>
+                            <div class="project-meta">
+                                <div class="meta-label">Security Focus:</div>
+                                <div class="meta-val">Recon Automation, Command Injection Prevention, Concurrent Scripting</div>
+                            </div>
+                            <div class="project-meta">
+                                <div class="meta-label">Tools Used:</div>
+                                <div class="project-tags">
+                                    <span>Python</span>
+                                    <span>Go</span>
+                                    <span>Gobuster</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Labs & Certifications Section -->
+        <section id="labs" class="labs-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <div class="section-tag">05 // HANDS-ON PRACTICE</div>
+                    <h2 class="section-title">Security Labs & Certifications</h2>
+                    <div class="accent-line"></div>
+                </div>
+
+                <div class="labs-grid">
+                    
+                    <!-- HTB Card -->
+                    <div class="lab-card">
+                        <div class="lab-icon">
+                            <i data-lucide="network"></i>
+                        </div>
+                        <div class="lab-details">
+                            <h3>Hack The Box</h3>
+                            <p class="lab-platform">Active Pen-Testing Laboratory</p>
+                            <p class="lab-desc">
+                                Regularly resolving target boxes in Hack The Box environment. Actively working on Linux/Windows privilege escalation methods, service exploitation, and custom scripting challenges.
+                            </p>
+                            <div class="lab-status">
+                                <span class="status-label">Profile Status:</span>
+                                <span class="status-value">Active Challenger</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- THM Card -->
+                    <div class="lab-card">
+                        <div class="lab-icon">
+                            <i data-lucide="shield-alert"></i>
+                        </div>
+                        <div class="lab-details">
+                            <h3>TryHackMe</h3>
+                            <p class="lab-platform">Practical Lab Training</p>
+                            <p class="lab-desc">
+                                Completed training modules, targeting rooms centered around Web Fundamentals, OWASP Top 10 vulnerabilities, Nmap scan mechanics, and structural active directory concepts.
+                            </p>
+                            <div class="lab-status">
+                                <span class="status-label">Track Focus:</span>
+                                <span class="status-value">Jr. Penetration Tester</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="certifications-wrapper">
+                    <h3 class="certs-title text-center">Certificates</h3>
+                    <div class="certs-grid">
+                        
+                        <div class="cert-card">
+                            <div class="cert-card-icon">
+                                <i data-lucide="award"></i>
+                            </div>
+                            <div class="cert-card-body">
+                                <h3>Capture The Flag (CTF) Challenge Certificate</h3>
+                                <p class="cert-issuer">Offenso Academy / Cybersecurity Challenge</p>
+                                <p class="cert-desc">
+                                    Awarded for outstanding performance and successful flag captures in simulated target environments. Demonstration of reconnaissance, exploitation, and post-exploitation workflows.
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <div class="section-tag">06 // INQUIRIES</div>
+                    <h2 class="section-title">Let's Connect</h2>
+                    <p class="section-subtitle">
+                        Interested in cybersecurity opportunities, security projects, and professional networking.
+                    </p>
+                    <div class="accent-line"></div>
+                </div>
+
+                <div class="contact-grid">
+                    
+                    <div class="contact-info">
+                        
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i data-lucide="mail"></i>
+                            </div>
+                            <div class="info-details">
+                                <span class="info-label">Email</span>
+                                <a href="mailto:nihal.cybersec@gmail.com" class="info-link">nihal.cybersec@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i data-lucide="phone"></i>
+                            </div>
+                            <div class="info-details">
+                                <span class="info-label">Phone</span>
+                                <a href="tel:+919876543210" class="info-link">+91 98765 43210</a>
+                            </div>
+                        </div>
+
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i data-lucide="linkedin"></i>
+                            </div>
+                            <div class="info-details">
+                                <span class="info-label">LinkedIn</span>
+                                <a href="https://linkedin.com/in/muhammad-nihal" target="_blank" rel="noopener noreferrer" class="info-link">linkedin.com/in/muhammad-nihal</a>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="contact-form-wrapper">
+                        <form id="contactForm" class="contact-form">
+                            <div class="form-group">
+                                <label for="formName" class="form-label">Full Name</label>
+                                <input type="text" id="formName" name="name" class="form-control" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="formEmail" class="form-label">Email Address</label>
+                                <input type="email" id="formEmail" name="email" class="form-control" placeholder="your.name@company.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="formSubject" class="form-label">Subject</label>
+                                <input type="text" id="formSubject" name="subject" class="form-control" placeholder="Security Assessment / Opportunities" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="formMessage" class="form-label">Message</label>
+                                <textarea id="formMessage" name="message" rows="5" class="form-control" placeholder="Write your message details here..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary form-submit-btn">
+                                <i data-lucide="send" class="btn-icon-left"></i>Send Secure Message
+                            </button>
+                            <div id="formFeedback" class="form-feedback"></div>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p class="footer-copy">&copy; 2026 Muhammad Nihal. All rights reserved.</p>
+            <div class="footer-status">
+                <span class="status-indicator-green"></span>
+                <span>All Systems Operational (SSL/TLS Active)</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
